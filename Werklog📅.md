@@ -10,7 +10,11 @@
 * Maken van schetsen
 
 #### Wiki 
-##### Analyse
+##### [Analyse](https://github.com/SamaraFellaDina/the-web-is-for-everyone-interactive-functionality/wiki/1.-Analyse%F0%9F%94%8E)
+* Het schrijven van het [doel](https://github.com/SamaraFellaDina/the-web-is-for-everyone-interactive-functionality/wiki/1.-Analyse%F0%9F%94%8E#wat-is-de-bedoeling-van-deze-sprint) van de opdracht
+
+##### [Ontwerpen](https://github.com/SamaraFellaDina/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F)
+* Het starten aan de deeltaak van het maken van een [UML diagram](https://github.com/SamaraFellaDina/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#schetsen-van-een-uml-diagram)
 
 ## 19-03-24📅
 ## 20-03-24📅
