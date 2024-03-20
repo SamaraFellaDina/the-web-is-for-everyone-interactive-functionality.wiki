@@ -24,7 +24,15 @@
 #### Wiki
 ##### [Ontwerpen](https://github.com/SamaraFellaDina/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F)
 * Het afronden van de [UML diagram](https://github.com/SamaraFellaDina/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#schetsen-van-een-uml-diagram)
+
 ## 20-03-24📅
+### Wat heb je vandaag gedaan?
+* Ik heb gekeken naar de verschillende UI-states
+* Ik heb de UI-states opdracht gemaakt. 
+
+#### Wiki
+
+
 ## 21-03-24📅
 ## 22-03-24📅
 
